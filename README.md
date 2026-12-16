@@ -44,23 +44,23 @@ Programming Language| Python
 - scikit-rf (for future development)
 
 
-## 5. Simulation Results
 
 ### 5.1 S-Parameter Analysis
 
-![S-Parameter Analysis](./s_parameters.png)
+![S-Parameter Analysis](./download%20(14).png)
 
 ### 5.2 Forward Gain Analysis
 
-![LNA Gain Response](./gain_response.png)
+![LNA Gain Response](./download%20(13).png)
 
 ### 5.3 Stability Analysis
 
-![LNA Stability Analysis](./stability_analysis.png)
+![LNA Stability Analysis](./download%20(15).png)
 
 ### 5.4 Noise Figure Analysis
 
-![LNA Noise Figure](./noise_figure.png)
+![LNA Noise Figure](./download%20(16).png)
+
 
 6. Key RF Performance Parameters
 
