@@ -43,41 +43,24 @@ Programming Language| Python
 - Matplotlib
 - scikit-rf (for future development)
 
-5. Simulation Results
 
-5.1 S-Parameter Analysis
+## 5. Simulation Results
 
-Evaluate the four fundamental S-parameters:
+### 5.1 S-Parameter Analysis
 
-- S11 – Input Reflection Coefficient
-- S21 – Forward Transmission Gain
-- S12 – Reverse Transmission
-- S22 – Output Reflection Coefficient
+![S-Parameter Analysis](./s_parameters.png)
 
-"LNA S-Parameter Analysis" (results/s_parameters.png)
+### 5.2 Forward Gain Analysis
 
-5.2 Forward Gain Analysis
+![LNA Gain Response](./gain_response.png)
 
-Evaluate the forward gain response and maximum available gain across the frequency sweep.
+### 5.3 Stability Analysis
 
-"LNA Gain Response" (results/gain_response.png)
+![LNA Stability Analysis](./stability_analysis.png)
 
-5.3 Stability Analysis
+### 5.4 Noise Figure Analysis
 
-Evaluate unconditional stability using Rollet's stability factor and the determinant of the S-parameter matrix.
-
-The conventional two-port stability conditions are:
-
-- K > 1
-- |Δ| < 1
-
-"LNA Stability Analysis" (results/stability_analysis.png)
-
-5.4 Noise Figure Analysis
-
-Investigate the amplifier's noise performance using minimum noise figure, equivalent noise resistance and optimum source reflection coefficient.
-
-"LNA Noise Figure" (results/noise_figure.png)
+![LNA Noise Figure](./noise_figure.png)
 
 6. Key RF Performance Parameters
 
